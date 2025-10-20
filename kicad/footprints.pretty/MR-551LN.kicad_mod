@@ -1,0 +1,135 @@
+(footprint "MR-551LN"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e8f5224a-26ea-4201-9884-502d08cc6b19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MR-551LN"
+		(at 0 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f85c7a14-1fa6-4a53-ab7e-f5a346951654")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mepc.jp/store/pdf/est/drawing/MR-551LN.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5fb90867-c6ea-4226-8964-814e9b42b51e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3e6500a-eaa1-4340-a89f-0c82e8628941")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5 -14)
+		(end 5 -14)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "96c1cccd-c5b4-4fea-9242-96ce56f4fd91")
+	)
+	(fp_line
+		(start -4.953 -10.033)
+		(end -5 -1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "40d54ad8-ce8a-4b63-8994-6d615943844e")
+	)
+	(fp_line
+		(start 5 -14)
+		(end 5 -1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8d59c6dd-13c2-48e5-b2d6-f2abe8a7be38")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bed00ae3-dc1d-4215-aae4-f4cac18e4495")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -3.75 -4)
+		(size 1.4 1.4)
+		(drill 1.4)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "7fcbec58-ad4c-4fb3-9445-f494798ca380")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -10.5)
+		(size 1.5 1.5)
+		(drill 1.5)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "8e76ff49-f1f6-42cb-bc56-7d49693b5d5e")
+	)
+	(pad "" np_thru_hole circle
+		(at 3.75 -4)
+		(size 1.4 1.4)
+		(drill 1.4)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "6b117921-3318-47fd-ae09-6bcc3313b231")
+	)
+	(pad "1" thru_hole oval
+		(at -5 -12 180)
+		(size 2 3.2)
+		(drill oval 1 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5bb30419-e4fe-485f-aa4e-912863cd17f6")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -4.7)
+		(size 3.5 2.5)
+		(drill oval 2.5 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "81f2a551-7a87-4154-ae19-105c857d86fe")
+	)
+	(embedded_fonts no)
+)
